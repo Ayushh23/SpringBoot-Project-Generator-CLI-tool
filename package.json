@@ -1,0 +1,27 @@
+{
+  "name": "create-springb",
+  "version": "1.0.6",
+  "description": "CLI tool to generate clean-architecture Spring Boot applications",
+  "type": "module",
+  "bin": {
+    "create-springb": "./bin/index.js"
+  },
+  "keywords": [
+    "springboot",
+    "java",
+    "backend",
+    "cli",
+    "generator",
+    "spring-initializr"
+  ],
+  "author": "Ayush Raj",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "chalk": "^5.3.0",
+    "commander": "^11.0.0",
+    "inquirer": "^9.2.0",
+    "ora": "^8.0.0",
+    "unzipper": "^0.10.14"
+  }
+}
